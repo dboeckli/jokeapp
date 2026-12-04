@@ -1,5 +1,13 @@
 # Jokeapp - Chuck Norris Joke Generator
 
+[![Maven Build](https://github.com/dboeckli/jokeapp/actions/workflows/maven-build.yml/badge.svg)](https://github.com/dboeckli/jokeapp/actions/workflows/maven-build.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_jokeapp&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=dboeckli_jokeapp)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_jokeapp&metric=coverage)](https://sonarcloud.io/summary/new_code?id=dboeckli_jokeapp)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_jokeapp&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_jokeapp)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_jokeapp&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_jokeapp)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_jokeapp&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_jokeapp)
+
 ## Description
 
 Jokeapp is a Spring Boot application that generates and displays random Chuck Norris jokes. The application uses the `ChuckNorrisQuotes` library to generate jokes and presents them through a simple web interface.
@@ -68,15 +76,13 @@ repo, starts the agent, and connects the IntelliJ MCP server.
 Allow the kit source (GitHub without cloning):
 
 ```powershell
-sbx settings set kit.allowedSources --% "[\"docker.io/\",\"codeberg.org/dboeckli/\"]"
+sbx settings set kit.allowedSources --% "[\"docker.io/\",\"github.com/dboeckli/\",\"codeberg.org/dboeckli/\"]"
 ```
 
 Start a new sandbox:
 
 ```powershell
-sbx run opencode `
-    --kit "git+https://codeberg.org/dboeckli/opencode-sandbox-kit.git#dir=opencode-agent" `
-    --template docker.io/domboeckli/sbx-opencode-tooling:latest `
+sbx run docker.io/domboeckli/sbx-opencode:latest `
     --skills=off `
     --static-mcp idea,k8s,docker `
     . `
@@ -161,3 +167,8 @@ kubectl run busybox-test --rm -it --image=busybox:1.36 --namespace=jokeapp --com
 ```
 
 You can use the actuator rest call to verify via port 30080
+
+## Credits
+
+Many thanks to **John Thompson** ([@springframeworkguru](https://github.com/springframeworkguru), [springframework.guru](https://springframework.guru))
+for his excellent Spring Framework / Spring Boot courses on Udemy.
