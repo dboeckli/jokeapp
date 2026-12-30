@@ -49,7 +49,7 @@
     <logstash-logback.version>9.0</logstash-logback.version>
     <exec-maven-plugin.version>3.8.0</exec-maven-plugin.version>
     <properties-maven-plugin.version>1.5.0</properties-maven-plugin.version>
-    <merge-yaml-plugin.version>1.4</merge-yaml-plugin.version>
+    <merge-yaml-plugin.version>1.0.0</merge-yaml-plugin.version>
     <spring-javaformat-maven-plugin.version>0.0.48</spring-javaformat-maven-plugin.version>
     <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
     <chuck-norris-for-actuator.version>2.4.0</chuck-norris-for-actuator.version>
@@ -502,8 +502,8 @@
       </plugin>
 
       <plugin>
-        <groupId>cd.connect.maven</groupId>
-        <artifactId>merge-yaml-plugin</artifactId>
+        <groupId>io.github.dboeckli</groupId>
+        <artifactId>merge-yaml-maven-plugin</artifactId>
         <version>${merge-yaml-plugin.version}</version>
         <configuration>
           <indentSize>2</indentSize>
